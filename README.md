@@ -39,25 +39,19 @@ This sample demonstrates how to bind data to the Syncfusion [Blazor TreeView](ht
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the solution folder.
-
-```bash
-cd Binding-List-Data-and-Service-URLs-to-the-Blazor-TreeView
-```
-
-4. Restore NuGet packages.
-
-```bash
-dotnet restore
-```
-
-5. Run the application.
-
-```bash
-dotnet run
-```
-
-6. Open the application URL displayed in the terminal and verify that the TreeView successfully displays both local and remote data sources.
+3. Navigate to the directory containing `.csproj` file.
+4. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+5. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+6. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
 
 ## Support and Feedback
 
