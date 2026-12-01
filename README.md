@@ -12,7 +12,6 @@ The purpose of this project is to help developers understand how to bind differe
 - **Remote Data Integration** - Shows how to populate TreeView nodes dynamically using service URLs and remote data sources.
 - **Expandable Tree Structure** - Enables users to navigate hierarchical data through expandable and collapsible nodes.
 - **Automatic Child Node Loading** - Retrieves and displays child records based on the selected parent node.
-- **DataManager Support** - Utilizes Syncfusion DataManager to connect with and manage remote data services.
 - **Flexible Data Mapping** - Maps data fields such as node text, ID, parent ID, and child references to TreeView nodes.
 - **Asynchronous Data Loading** - Loads data efficiently from web services to improve application responsiveness.
 - **Large Dataset Handling** - Provides a scalable approach for displaying hierarchical data from local and remote sources.
