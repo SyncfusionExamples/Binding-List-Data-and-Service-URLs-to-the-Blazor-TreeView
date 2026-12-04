@@ -1,61 +1,60 @@
 # Binding List Data and Service URLs to the Blazor TreeView
 
-**Repository Description**  
-This repository contains a quick‑start Blazor WebAssembly sample that demonstrates how to bind both local list data and remote service URLs to the Syncfusion Blazor TreeView component.
+This repository contains a quick‑start Blazor WebAssembly sample that demonstrates how to bind both local list data and remote service URLs to the Syncfusion [Blazor TreeView](https://www.syncfusion.com/blazor-components/blazor-treeview) component. This sample illustrates how hierarchical data structures can be rendered using the TreeView, showcasing both in‑memory data binding and dynamic loading from remote server endpoints.
 
-This sample illustrates how hierarchical data structures can be rendered using the TreeView, showcasing both in‑memory data binding and dynamic loading from remote server endpoints.
+## Overview
 
-## Project Overview
-The purpose of this project is to help developers understand how to bind different data sources to the Syncfusion Blazor TreeView component. It provides examples for displaying hierarchical list data as well as retrieving tree data asynchronously from remote service URLs.
+The purpose of this project is to help developers understand how to bind different data sources to the Syncfusion [Blazor TreeView](https://www.syncfusion.com/blazor-components/blazor-treeview) component. It provides examples for displaying hierarchical list data as well as retrieving tree data asynchronously from remote service URLs.
 
 ## Features
-- Integration of the Syncfusion Blazor TreeView component  
-- Bind hierarchical local list data  
-- Bind TreeView nodes using remote service URLs  
-- Support for dynamic data loading in Blazor WebAssembly  
-- Clean and responsive tree‑based UI  
 
-## Examples
-- Online demo:  
-  https://blazor.syncfusion.com/demos/gantt-chart/remote-data
+- **Hierarchical Data Binding** - Demonstrates how to bind local data collections to the TreeView component and display parent-child relationships.
+- **Remote Data Integration** - Shows how to populate TreeView nodes dynamically using service URLs and remote data sources.
+- **Expandable Tree Structure** - Enables users to navigate hierarchical data through expandable and collapsible nodes.
+- **Automatic Child Node Loading** - Retrieves and displays child records based on the selected parent node.
+- **Flexible Data Mapping** - Maps data fields such as node text, ID, parent ID, and child references to TreeView nodes.
+- **Asynchronous Data Loading** - Loads data efficiently from web services to improve application responsiveness.
+- **Large Dataset Handling** - Provides a scalable approach for displaying hierarchical data from local and remote sources.
+- **Blazor TreeView Integration** - Demonstrates the configuration and usage of the Blazor TreeView component in a Blazor application.
 
 ## Prerequisites
-Ensure the following requirements are met before running this project:
-- Visual Studio 2022  
-- .NET SDK compatible with Blazor WebAssembly  
 
-## Installation and Running the Project
-1. Check out or clone this repository to a local directory.
-2. Open the solution file using Visual Studio 2022.
-3. Restore the NuGet packages by rebuilding the solution.
-4. Build and run the project to view the TreeView rendered with bound data.
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Usage
-Run the application and explore how the TreeView loads:
-- Hierarchical data from a local list source  
-- Tree node data dynamically from a remote service URL  
+## How to run the project
 
-This approach can be used for file explorers, organizational charts, category trees, or dynamic navigation menus.
+**Visual Studio 2026**:
 
-## Documentation
-- **General Syncfusion documentation:**  
-  https://help.syncfusion.com/
-- **Blazor Introduction:**  
-  https://blazor.syncfusion.com/documentation/introduction
-- **Blazor TreeView Getting Started:**  
-  https://blazor.syncfusion.com/documentation/treeview/getting-started
+* Checkout this project to a location in your disk.
+* Open the project (`BindingListDataSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-## Additional Resources
-- **TreeView data binding documentation:**  
-  https://blazor.syncfusion.com/documentation/treeview/data-binding
-- **Tutorial video – Binding data to Blazor TreeView:**  
-  https://www.syncfusion.com/tutorial-videos/blazor/treeview?title=binding-list-data-and-service-urls-to-the-blazor-treeview
+**Visual Studio Code**:
 
-## Troubleshooting
-- Ensure the correct .NET SDK and Visual Studio version are installed.
-- Verify that remote service URLs are accessible.
-- Rebuild the solution if NuGet packages fail to restore.
-- Check browser developer tools for network or runtime errors.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BindingListDataSample.csproj` file is located.
+* Restore the project dependencies:
 
-## Support
-For detailed API references, configuration options, and advanced usage examples, refer to the Syncfusion Blazor TreeView documentation links provided above.
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## References
+
+**Documentation**: https://blazor.syncfusion.com/documentation/treeview/getting-started
+
+**Watch Videos**:  https://www.syncfusion.com/tutorial-videos/blazor/treeview?title=binding-list-data-and-service-urls-to-the-blazor-treeview
+
+**Online example**: https://blazor.syncfusion.com/demos/treeview/default-functionalities?theme=fluent2
